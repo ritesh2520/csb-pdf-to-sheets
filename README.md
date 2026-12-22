@@ -14,6 +14,11 @@ Python 3.11 or newer is required. From this project folder:
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+## dependencies 
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 Open http://127.0.0.1:8000. Enter the folder and click **Import and append**. The page shows a compact progress summary and any import errors. Use one server process/worker so concurrent import requests share the same lock. Keep the server running while an import runs. Refreshing the browser resumes progress tracking; restarting the server clears job history.
